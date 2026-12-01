@@ -1,6 +1,6 @@
 {
   "pais": "Finlandia",
-  "revisado": "2026-11-30T08:05:00+01:00",
+  "revisado": "2026-12-01T08:10:00+01:00",
   "nivel": "ambar",
   "etiqueta": "Todo bien, con vigilancia",
   "titular": "Puedes usar Polymarket con normalidad. Nada cambia hasta, como pronto, julio de 2027.",
@@ -79,24 +79,24 @@
   ],
   "fuentes": [
     {
-      "titulo": "Polymarket API: lista oficial de geobloqueo (FI no aparece, 30-11-2026)",
-      "url": "https://docs.polymarket.com/api-reference/geoblock.md"
+      "titulo": "Polymarket API: lista oficial de geobloqueo (FI no aparece, 01-12-2026)",
+      "url": "https://docs.polymarket.com/cn/api-reference/geoblock.md"
     },
     {
       "titulo": "Storting: comisión rechaza más restricciones a mercados de predicción; bloqueo DNS solo notificado (17-11-2026)",
       "url": "https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2026-2027/inns-202627-052s.pdf"
     },
     {
-      "titulo": "SBC News: el Parlamento noruego debate más restricciones; sin bloqueo final (23-11-2026)",
-      "url": "https://sbcnews.co.uk/europe/2026/11/23/norway-prediction-markets/"
+      "titulo": "Affpapa: Noruega notifica bloqueo DNS de Polymarket; decisión pendiente (12-10-2026)",
+      "url": "https://affpapa.com/norway-to-block-kalshi-polymarket-60-more-illegal-websites/"
     },
     {
-      "titulo": "Finance Magnates: Polymarket busca licencia financiera en la UE (23-09-2026)",
-      "url": "https://www.financemagnates.com/fintech/polymarket-wants-financial-status-in-europe-but-it-may-come-with-a-retail-ban/"
+      "titulo": "iGaming Business: ESMA y los mercados de predicción en Europa; ningún país nórdico (23-07-2026)",
+      "url": "https://igamingbusiness.com/prediction-markets/esma-prediction-markets-free-ride-europe/"
     },
     {
-      "titulo": "Dagens PS: Noruega quiere bloquear Polymarket; Suecia no puede (08-10-2026)",
-      "url": "https://www.dagensps.se/bors-finans/norge-vill-blockera-polymarket-sverige-saknar-verktyget/"
+      "titulo": "iGaming Atlas: nueve reguladores europeos contra mercados de predicción; Finlandia no está (act. 03-11-2026)",
+      "url": "https://igaming-atlas.com/watch/europe-nine-regulators-prediction-markets"
     },
     {
       "titulo": "E24: Noruega notifica bloqueo DNS de Polymarket, sin decisión final (08-10-2026)",
