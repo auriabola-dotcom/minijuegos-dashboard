@@ -1,6 +1,6 @@
 {
   "pais": "Finlandia",
-  "revisado": "2026-12-03T08:05:00+01:00",
+  "revisado": "2026-12-04T07:59:00+01:00",
   "nivel": "ambar",
   "etiqueta": "Todo bien, con vigilancia",
   "titular": "Puedes usar Polymarket con normalidad. Nada cambia hasta, como pronto, julio de 2027.",
@@ -79,7 +79,7 @@
   ],
   "fuentes": [
     {
-      "titulo": "Polymarket API: lista oficial de geobloqueo (FI no aparece, 03-12-2026)",
+      "titulo": "Polymarket API: lista oficial de geobloqueo (FI no aparece, 04-12-2026)",
       "url": "https://docs.polymarket.com/api-reference/geoblock.md"
     },
     {
@@ -95,8 +95,8 @@
       "url": "https://igamingbusiness.com/prediction-markets/esma-prediction-markets-free-ride-europe/"
     },
     {
-      "titulo": "iGaming Atlas: nueve reguladores europeos contra mercados de predicción; Finlandia no está (act. 03-11-2026)",
-      "url": "https://igaming-atlas.com/watch/europe-nine-regulators-prediction-markets"
+      "titulo": "VIP-Grinders: prohibiciones de mercados de predicción; Finlandia sin entrada (verif. 19-11-2026)",
+      "url": "https://www.vip-grinders.com/research/prediction-markets-banned-countries/"
     },
     {
       "titulo": "E24: Noruega notifica bloqueo DNS de Polymarket, sin decisión final (08-10-2026)",
