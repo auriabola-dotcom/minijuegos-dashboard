@@ -1,6 +1,6 @@
 {
   "pais": "Finlandia",
-  "revisado": "2026-12-07T08:05:14+01:00",
+  "revisado": "2026-12-08T08:06:00+01:00",
   "nivel": "ambar",
   "etiqueta": "Todo bien, con vigilancia",
   "titular": "Puedes usar Polymarket con normalidad. Nada cambia hasta, como pronto, julio de 2027.",
@@ -79,7 +79,7 @@
   ],
   "fuentes": [
     {
-      "titulo": "Polymarket API: lista oficial de geobloqueo (FI no aparece, 07-12-2026)",
+      "titulo": "Polymarket API: lista oficial de geobloqueo (FI no aparece, 08-12-2026)",
       "url": "https://docs.polymarket.com/api-reference/geoblock"
     },
     {
