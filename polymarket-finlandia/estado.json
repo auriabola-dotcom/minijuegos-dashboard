@@ -1,6 +1,6 @@
 {
   "pais": "Finlandia",
-  "revisado": "2026-12-08T08:06:00+01:00",
+  "revisado": "2026-12-09T08:15:00+01:00",
   "nivel": "ambar",
   "etiqueta": "Todo bien, con vigilancia",
   "titular": "Puedes usar Polymarket con normalidad. Nada cambia hasta, como pronto, julio de 2027.",
@@ -79,32 +79,32 @@
   ],
   "fuentes": [
     {
-      "titulo": "Polymarket API: lista oficial de geobloqueo (FI no aparece, 08-12-2026)",
-      "url": "https://docs.polymarket.com/api-reference/geoblock"
-    },
-    {
-      "titulo": "Storting: comisión rechaza más restricciones a mercados de predicción; bloqueo DNS solo notificado (17-11-2026)",
-      "url": "https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2026-2027/inns-202627-052s.pdf"
-    },
-    {
-      "titulo": "Affpapa: Noruega notifica bloqueo DNS de Polymarket; decisión pendiente (12-10-2026)",
-      "url": "https://affpapa.com/norway-to-block-kalshi-polymarket-60-more-illegal-websites/"
-    },
-    {
-      "titulo": "iGaming Business: ESMA y los mercados de predicción en Europa; ningún país nórdico (23-07-2026)",
-      "url": "https://igamingbusiness.com/prediction-markets/esma-prediction-markets-free-ride-europe/"
+      "titulo": "Polymarket API: lista oficial de geobloqueo (FI no aparece)",
+      "url": "https://docs.polymarket.com/api-reference/geoblock.md"
     },
     {
       "titulo": "AirdropAlert: países restringidos por Polymarket; Finlandia sin restricción (dic. 2026)",
       "url": "https://airdropalert.com/blogs/polymarket-restricted-countries/"
     },
     {
-      "titulo": "E24: Noruega notifica bloqueo DNS de Polymarket, sin decisión final (08-10-2026)",
-      "url": "https://e24.no/naeringsliv/i/77p9XB/lotteritilsynet-blokkerer-polymarket"
+      "titulo": "iGamingToday: Noruega evaluará su bloqueo DNS antes del 31-3-2027 (01-12-2026)",
+      "url": "https://www.igamingtoday.com/norway-to-review-impact-of-dns-blocking-on-illegal-gambling-market/"
     },
     {
-      "titulo": "EMTA (Estonia): lista de webs de juego bloqueadas (act. 02-10-2026)",
-      "url": "https://emta.ee/ariklient/registreerimine-ettevotlus/hasartmangukorraldajale/blokeeritud-hasartmangu"
+      "titulo": "Coinperps: bloqueos de Polymarket por país; Dinamarca y Lituania, Noruega pendiente (27-10-2026)",
+      "url": "https://www.coinperps.com/learn/polymarket-restricted-countries"
+    },
+    {
+      "titulo": "Suomitoday: Finlandia sin decisión pública sobre mercados de predicción (act. 12-11-2026)",
+      "url": "https://suomitoday.com/blogi/ennustemarkkinat-ja-rahapelisaantely-euroopassa-suomen-tilanne-on-yha-avoin/"
+    },
+    {
+      "titulo": "Dagens PS: Noruega quiere bloquear Polymarket; Suecia no tiene la herramienta (08-10-2026)",
+      "url": "https://www.dagensps.se/bors-finans/norge-vill-blockera-polymarket-sverige-saknar-verktygetnorge-vill/"
+    },
+    {
+      "titulo": "Storting: comisión rechaza más restricciones a mercados de predicción (17-11-2026)",
+      "url": "https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2026-2027/inns-202627-052s.pdf"
     },
     {
       "titulo": "Vero: tributación de ganancias de juego fuera de la UE/EEE (2023)",
