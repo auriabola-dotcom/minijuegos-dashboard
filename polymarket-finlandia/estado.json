@@ -1,6 +1,6 @@
 {
   "pais": "Finlandia",
-  "revisado": "2026-12-11T08:04:27+01:00",
+  "revisado": "2026-12-12T08:04:48+01:00",
   "nivel": "ambar",
   "etiqueta": "Todo bien, con vigilancia",
   "titular": "Puedes usar Polymarket con normalidad. Nada cambia hasta, como pronto, julio de 2027.",
@@ -79,28 +79,32 @@
   ],
   "fuentes": [
     {
-      "titulo": "Polymarket API: lista oficial de geobloqueo (FI no aparece)",
+      "titulo": "AirdropAlert: Finlandia fuera de bloqueo y de «solo cerrar» (act. dic. 2026)",
+      "url": "https://airdropalert.com/blogs/polymarket-restricted-countries/"
+    },
+    {
+      "titulo": "StartPolymarket: Finlandia accesible, sin medidas contra usuarios (02-12-2026)",
+      "url": "https://startpolymarket.com/countries/finland/"
+    },
+    {
+      "titulo": "SBC News: Polymarket pide a la Comisión Europea regularlo como producto financiero (09-12-2026)",
+      "url": "https://sbcnews.co.uk/technology/2026/12/09/polymarket-ec-pitch"
+    },
+    {
+      "titulo": "iGaming Atlas: 9 reguladores europeos contra mercados de predicción; ninguno nórdico (act. 02-12-2026)",
+      "url": "https://igaming-atlas.com/watch/europe-nine-regulators-prediction-markets"
+    },
+    {
+      "titulo": "PALAI: Noruega anuncia bloqueo DNS de Polymarket (12-10-2026)",
+      "url": "https://www.palai.media/en/news/norway-dns-blocking-kalshi-polymarket-gambling-sites"
+    },
+    {
+      "titulo": "Polymarket API: lista oficial de geobloqueo",
       "url": "https://docs.polymarket.com/api-reference/geoblock.md"
     },
     {
-      "titulo": "Polymarket Help: restricciones geográficas; Finlandia no aparece (dic. 2026)",
-      "url": "https://help.polymarket.com/en/articles/13364163-geographic-restrictions"
-    },
-    {
-      "titulo": "Wisevoter: Polymarket pide a la UE regularlo como producto financiero (09-12-2026)",
-      "url": "https://wisevoter.com/world/2026/12/09/polymarket-eu-prediction-markets-financial-products"
-    },
-    {
-      "titulo": "iGamingToday: Noruega evaluará su bloqueo DNS antes del 31-3-2027 (01-12-2026)",
-      "url": "https://www.igamingtoday.com/norway-to-review-impact-of-dns-blocking-on-illegal-gambling-market/"
-    },
-    {
-      "titulo": "Suomitoday: Finlandia sin decisión pública sobre mercados de predicción (act. 12-11-2026)",
-      "url": "https://suomitoday.com/blogi/ennustemarkkinat-ja-rahapelisaantely-euroopassa-suomen-tilanne-on-yha-avoin/"
-    },
-    {
-      "titulo": "AirdropAlert: Finlandia, Suecia y Noruega sin restricciones (dic. 2026)",
-      "url": "https://airdropalert.com/blogs/polymarket-restricted-countries/"
+      "titulo": "Polymarket: qué se puede hacer en países «solo cerrar»",
+      "url": "https://docs.polymarket.com/polymarket-learn/FAQ/geoblocking"
     },
     {
       "titulo": "Storting: comisión rechaza más restricciones a mercados de predicción (17-11-2026)",
@@ -113,10 +117,6 @@
     {
       "titulo": "Vero: resolución KVL 39/2025 sobre juego fuera del EEE",
       "url": "https://www.vero.fi/syventavat-vero-ohjeet/ennakkoratkaisut/354985/kvl0392025/"
-    },
-    {
-      "titulo": "Polymarket: qué se puede hacer en países «solo cerrar»",
-      "url": "https://docs.polymarket.com/polymarket-learn/FAQ/geoblocking"
     }
   ]
 }
